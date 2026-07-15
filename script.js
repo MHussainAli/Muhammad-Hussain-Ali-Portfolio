@@ -16,42 +16,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 /* ============================================================
-                FOOTER YEAR
-    Automatically updates the copyright year.
+    NOTE: The site header (navigation + active link) and footer
+    (copyright year) are rendered by components.js as shared
+    layout components. See components.js for those.
 ============================================================ */
-
-const footer = document.querySelector("footer p");
-
-if (footer) {
-
-    const year = new Date().getFullYear();
-
-    footer.innerHTML = `© ${year} Muhammad Hussain Ali <br> All Rights Reserved.`;
-
-}
-
-
-/* ============================================================
-            ACTIVE NAVIGATION LINK
-
-Highlights the current page automatically.
-============================================================ */
-
-const currentPage = window.location.pathname.split("/").pop();
-
-const navLinks = document.querySelectorAll("nav ul li a");
-
-navLinks.forEach(link => {
-
-    const fileName = link.getAttribute("href");
-
-    if (fileName === currentPage) {
-
-        link.classList.add("active");
-
-    }
-
-});
 
 
 /* ============================================================
