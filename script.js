@@ -5,28 +5,23 @@
 
 
 /* ============================================================
-                WEBSITE LOADED
-============================================================ */
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    console.log("Portfolio Loaded Successfully!");
-
-});
-
-
-/* ============================================================
                 FOOTER YEAR
     Automatically updates the copyright year.
 ============================================================ */
 
-const footer = document.querySelector("footer p");
+function updateFooterYear(doc = document) {
 
-if (footer) {
+    const footer = doc.querySelector("footer p");
 
-    const year = new Date().getFullYear();
+    if (footer) {
 
-    footer.innerHTML = `© ${year} Muhammad Hussain Ali <br> All Rights Reserved.`;
+        const year = new Date().getFullYear();
+
+        footer.innerHTML = `© ${year} Muhammad Hussain Ali <br> All Rights Reserved.`;
+
+    }
+
+    return footer;
 
 }
 
@@ -37,80 +32,96 @@ if (footer) {
 Highlights the current page automatically.
 ============================================================ */
 
-const currentPage = window.location.pathname.split("/").pop();
+function setActiveNavLink(doc = document, win = window) {
 
-const navLinks = document.querySelectorAll("nav ul li a");
+    const currentPage = win.location.pathname.split("/").pop();
 
-navLinks.forEach(link => {
+    const navLinks = doc.querySelectorAll("nav ul li a");
 
-    const fileName = link.getAttribute("href");
+    navLinks.forEach(link => {
 
-    if (fileName === currentPage) {
+        const fileName = link.getAttribute("href");
 
-        link.classList.add("active");
+        if (fileName === currentPage) {
 
-    }
+            link.classList.add("active");
 
-});
+        }
+
+    });
+
+    return currentPage;
+
+}
 
 
 /* ============================================================
             CONTACT FORM VALIDATION
 ============================================================ */
 
-const form = document.querySelector("form");
+function validateContactForm(form) {
 
-if (form) {
+    const name = form.querySelector("input[type='text']").value.trim();
 
-    form.addEventListener("submit", function (event) {
+    const email = form.querySelector("input[type='email']").value.trim();
 
-        event.preventDefault();
+    const subject = form.querySelectorAll("input")[2].value.trim();
 
-        const name = form.querySelector("input[type='text']").value.trim();
+    const message = form.querySelector("textarea").value.trim();
 
-        const email = form.querySelector("input[type='email']").value.trim();
+    if (name === "") {
 
-        const subject = form.querySelectorAll("input")[2].value.trim();
+        return { valid: false, message: "Please enter your name." };
 
-        const message = form.querySelector("textarea").value.trim();
+    }
 
-        if (name === "") {
+    if (email === "") {
 
-            alert("Please enter your name.");
+        return { valid: false, message: "Please enter your email." };
 
-            return;
+    }
 
-        }
+    if (subject === "") {
 
-        if (email === "") {
+        return { valid: false, message: "Please enter the subject." };
 
-            alert("Please enter your email.");
+    }
 
-            return;
+    if (message === "") {
 
-        }
+        return { valid: false, message: "Please write your message." };
 
-        if (subject === "") {
+    }
 
-            alert("Please enter the subject.");
+    return { valid: true, message: "Thank you! Your message has been submitted successfully." };
 
-            return;
+}
 
-        }
+function setupContactForm(doc = document, win = window) {
 
-        if (message === "") {
+    const form = doc.querySelector("form");
 
-            alert("Please write your message.");
+    if (form) {
 
-            return;
+        form.addEventListener("submit", function (event) {
 
-        }
+            event.preventDefault();
 
-        alert("Thank you! Your message has been submitted successfully.");
+            const result = validateContactForm(form);
 
-        form.reset();
+            win.alert(result.message);
 
-    });
+            if (result.valid) {
+
+                form.reset();
+
+            }
+
+        });
+
+    }
+
+    return form;
 
 }
 
@@ -119,15 +130,21 @@ if (form) {
             DOWNLOAD CV CHECK
 ============================================================ */
 
-const downloadButton = document.querySelector(".btn");
+function setupDownloadButton(doc = document) {
 
-if (downloadButton) {
+    const downloadButton = doc.querySelector(".btn");
 
-    downloadButton.addEventListener("click", function () {
+    if (downloadButton) {
 
-        console.log("CV Download Started");
+        downloadButton.addEventListener("click", function () {
 
-    });
+            console.log("CV Download Started");
+
+        });
+
+    }
+
+    return downloadButton;
 
 }
 
@@ -136,15 +153,21 @@ if (downloadButton) {
             PROFILE IMAGE CHECK
 ============================================================ */
 
-const profileImage = document.querySelector(".home-image img");
+function setupProfileImage(doc = document) {
 
-if (profileImage) {
+    const profileImage = doc.querySelector(".home-image img");
 
-    profileImage.onerror = function () {
+    if (profileImage) {
 
-        console.log("Profile image not found!");
+        profileImage.onerror = function () {
 
-    };
+            console.log("Profile image not found!");
+
+        };
+
+    }
+
+    return profileImage;
 
 }
 
@@ -153,17 +176,82 @@ if (profileImage) {
             WELCOME MESSAGE
 ============================================================ */
 
-console.log("======================================");
+function logWelcomeMessage() {
 
-console.log("Welcome to Muhammad Hussain Ali Portfolio");
+    console.log("======================================");
 
-console.log("Computer Science Student");
+    console.log("Welcome to Muhammad Hussain Ali Portfolio");
 
-console.log("Frontend Developer");
+    console.log("Computer Science Student");
 
-console.log("AI & Computer Vision Enthusiast");
+    console.log("Frontend Developer");
 
-console.log("======================================");
+    console.log("AI & Computer Vision Enthusiast");
+
+    console.log("======================================");
+
+}
+
+
+/* ============================================================
+                INITIALIZE
+============================================================ */
+
+function initPortfolio() {
+
+    updateFooterYear();
+
+    setActiveNavLink();
+
+    setupContactForm();
+
+    setupDownloadButton();
+
+    setupProfileImage();
+
+    logWelcomeMessage();
+
+}
+
+
+// Run in the browser (skip during automated tests).
+if (typeof document !== "undefined" && !(typeof process !== "undefined" && process.env && process.env.JEST_WORKER_ID)) {
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+        console.log("Portfolio Loaded Successfully!");
+
+    });
+
+    initPortfolio();
+
+}
+
+
+// Export for unit testing (Node / Jest environments).
+if (typeof module !== "undefined" && module.exports) {
+
+    module.exports = {
+
+        updateFooterYear,
+
+        setActiveNavLink,
+
+        validateContactForm,
+
+        setupContactForm,
+
+        setupDownloadButton,
+
+        setupProfileImage,
+
+        logWelcomeMessage,
+
+        initPortfolio,
+
+    };
+
+}
 
 
 /* ============================================================
