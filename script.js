@@ -66,49 +66,73 @@ if (form) {
 
         event.preventDefault();
 
-        const name = form.querySelector("input[type='text']").value.trim();
+        try {
 
-        const email = form.querySelector("input[type='email']").value.trim();
+            const nameInput = form.querySelector("input[type='text']");
 
-        const subject = form.querySelectorAll("input")[2].value.trim();
+            const emailInput = form.querySelector("input[type='email']");
 
-        const message = form.querySelector("textarea").value.trim();
+            const subjectInput = form.querySelectorAll("input")[2];
 
-        if (name === "") {
+            const messageInput = form.querySelector("textarea");
 
-            alert("Please enter your name.");
+            if (!nameInput || !emailInput || !subjectInput || !messageInput) {
 
-            return;
+                throw new Error("Contact form is missing one or more expected fields.");
+
+            }
+
+            const name = nameInput.value.trim();
+
+            const email = emailInput.value.trim();
+
+            const subject = subjectInput.value.trim();
+
+            const message = messageInput.value.trim();
+
+            if (name === "") {
+
+                alert("Please enter your name.");
+
+                return;
+
+            }
+
+            if (email === "") {
+
+                alert("Please enter your email.");
+
+                return;
+
+            }
+
+            if (subject === "") {
+
+                alert("Please enter the subject.");
+
+                return;
+
+            }
+
+            if (message === "") {
+
+                alert("Please write your message.");
+
+                return;
+
+            }
+
+            alert("Thank you! Your message has been submitted successfully.");
+
+            form.reset();
+
+        } catch (error) {
+
+            console.error("Contact form could not be submitted:", error);
+
+            alert("Sorry, something went wrong. Please try again later.");
 
         }
-
-        if (email === "") {
-
-            alert("Please enter your email.");
-
-            return;
-
-        }
-
-        if (subject === "") {
-
-            alert("Please enter the subject.");
-
-            return;
-
-        }
-
-        if (message === "") {
-
-            alert("Please write your message.");
-
-            return;
-
-        }
-
-        alert("Thank you! Your message has been submitted successfully.");
-
-        form.reset();
 
     });
 
@@ -140,11 +164,21 @@ const profileImage = document.querySelector(".home-image img");
 
 if (profileImage) {
 
-    profileImage.onerror = function () {
+    profileImage.addEventListener("error", function () {
 
-        console.log("Profile image not found!");
+        // Prevent the handler from firing again for the fallback.
 
-    };
+        profileImage.onerror = null;
+
+        console.error("Profile image failed to load:", profileImage.src);
+
+        // Degrade gracefully instead of showing a broken-image icon.
+
+        profileImage.classList.add("image-error");
+
+        profileImage.alt = "Profile image unavailable";
+
+    });
 
 }
 
