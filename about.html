@@ -2,218 +2,225 @@
 <html lang="en">
 
 <head>
-
-    <!-- ==========================================
-                BASIC SETTINGS
-    =========================================== -->
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>About | Muhammad Hussain Ali</title>
-
-    <!-- Google Font -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (e) {}
+  </script>
+  <title>About | Muhammad Hussain Ali</title>
+  <meta name="description"
+    content="Academic profile, research interests, languages, and personal details of Muhammad Hussain Ali, BS Computer Science student at NUML Faisalabad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ==========================================
-                    HEADER
-    =========================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-mark" aria-hidden="true">MHA</span>
+        <span>Hussain Ali</span>
+      </a>
 
-    <header>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span>Menu</span>
+          </button>
 
-        <a href="index.html" class="logo">
-
-            Portfolio.
-
-        </a>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html" class="active">About</a></li>
-
-                <li><a href="education.html">Education</a></li>
-
-                <li><a href="skills.html">Skills</a></li>
-
-                <li><a href="experience.html">Experience</a></li>
-
-                <li><a href="projects.html">Projects</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active" aria-current="page">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </nav>
 
-    </header>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-option-dark">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span class="theme-label">Dark</span>
+          </span>
+          <span class="theme-option-light">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span class="theme-label">Light</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- ==========================================
-                    ABOUT SECTION
-    =========================================== -->
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <header class="page-header" data-reveal>
+          <span class="eyebrow">Academic &amp; Developer Profile</span>
+          <h1>About Me</h1>
+          <p>
+            Computer Science undergraduate combining applied Artificial Intelligence, Computer Vision, and full-stack
+            engineering.
+          </p>
+        </header>
 
-    <section class="about-page">
-
-        <h1>About Me</h1>
-
-        <div class="about-container">
-
-            <!-- Left Side -->
-
-            <div class="about-image">
-
-                <img src="images/profile.jpeg" alt="Muhammad Hussain Ali">
-
+        <div class="about-layout">
+          <aside class="about-sidebar" data-reveal>
+            <div class="about-portrait">
+              <img src="images/profile.jpeg" alt="Muhammad Hussain Ali" width="320" height="320">
             </div>
 
-            <!-- Right Side -->
-
-            <div class="about-content">
-
-                <h2>Who Am I?</h2>
-
-                <p>
-
-                    Hello! I'm <strong>Muhammad Hussain Ali</strong>, a Computer Science student at the
-                    National University of Modern Languages (NUML), Faisalabad Campus.
-
-                </p>
-
-                <p>
-
-                    I enjoy building modern websites, learning new technologies,
-                    and working on Artificial Intelligence and Computer Vision projects.
-
-                </p>
-
-                <p>
-
-                    My Final Year Project is an AI Smart Surveillance System that uses
-                    YOLO for person detection, fire & smoke detection,
-                    fall detection, fighting detection and machine monitoring.
-
-                </p>
-
-                <p>
-
-                    My future goal is to pursue a fully funded Master's scholarship
-                    and contribute to the field of Artificial Intelligence and
-                    Software Engineering.
-
-                </p>
-
+            <div class="card">
+              <h2 style="font-size: 1.08rem; margin-block-end: 0.75rem;">Research Interests</h2>
+              <div class="tag-list">
+                <span class="tag">Artificial Intelligence</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Object Detection</span>
+                <span class="tag">Human Pose Estimation</span>
+                <span class="tag">Intelligent Surveillance</span>
+                <span class="tag">Industrial Safety AI</span>
+              </div>
             </div>
+          </aside>
 
+          <div class="card about-prose" data-reveal>
+            <h2>Who Am I?</h2>
+            <p>
+              I am <strong>Muhammad Hussain Ali</strong>, an 8th-semester Bachelor of Science in Computer Science (BSCS)
+              student at the <strong>National University of Modern Languages (NUML), Faisalabad Campus, Pakistan</strong>,
+              maintaining a CGPA of <strong>3.57 / 4.00</strong> (February 2023 – January 2027 expected).
+            </p>
+            <p>
+              My academic and project work centers on building practical applications in <strong>Artificial Intelligence</strong>,
+              <strong>Machine Learning</strong>, and <strong>Computer Vision</strong>, supported by end-to-end full-stack
+              and mobile software engineering. Across my coursework and self-directed projects, I have developed
+              YOLO-based parking occupancy analyzers, MediaPipe human pose estimation tools, browser-side virtual try-on
+              applications, interactive classical AI &amp; ML platforms, and real-time Node.js/MongoDB web applications.
+            </p>
+            <p>
+              For my Final Year Project, I am building the <strong>AI Smart Surveillance System (AISS)</strong>—an
+              industrial monitoring platform tailored for textile manufacturing environments that integrates face
+              recognition, intrusion, fall, fighting, and fire/smoke detection, visual machine-state tracking, and
+              automated alert generation across a web dashboard and a Flutter mobile frontend.
+            </p>
+            <p>
+              Alongside my studies, I gained practical experience in mobile Quality Assurance at Impulsive Soft (Lahore),
+              Android application development at Tech-Hub Faisalabad, and am currently completing a learning-focused
+              Full Stack Development internship at CodeAlpha. I am eager to pursue <strong>research opportunities,
+              graduate studies, internships, and software development roles</strong> where I can deepen my AI/ML
+              research capabilities and contribute to reliable, impactful software systems.
+            </p>
+
+            <div class="hero-actions" style="margin-block-start: 0.5rem;">
+              <a href="files/Muhammad_Hussain_Ali_CV.pdf" download="Muhammad_Hussain_Ali_CV.pdf" class="btn">
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Download Academic CV</span>
+              </a>
+              <a href="projects.html" class="btn btn-secondary">
+                <span>Browse Projects</span>
+              </a>
+            </div>
+          </div>
         </div>
 
-    </section>
+        <div class="info-grid" aria-label="Personal information summary">
+          <div class="info-card" data-reveal>
+            <span class="info-card-label">Full Name</span>
+            <p class="info-card-value">Muhammad Hussain Ali</p>
+            <p class="info-card-sub">Faisalabad, Punjab, Pakistan</p>
+          </div>
 
-    <!-- ==========================================
-                PERSONAL INFORMATION
-    =========================================== -->
+          <div class="info-card" data-reveal>
+            <span class="info-card-label">Degree &amp; Semester</span>
+            <p class="info-card-value">BS Computer Science</p>
+            <p class="info-card-sub">8th Semester (Feb 2023 – Jan 2027 expected)</p>
+          </div>
 
-    <section class="personal-info">
+          <div class="info-card" data-reveal>
+            <span class="info-card-label">Institution</span>
+            <p class="info-card-value">NUML Faisalabad Campus</p>
+            <p class="info-card-sub">Current CGPA: 3.57 / 4.00</p>
+          </div>
 
-        <h1>Personal Information</h1>
-
-        <div class="info-container">
-
-            <div class="info-box">
-
-                <h3>Full Name</h3>
-
-                <p>Muhammad Hussain Ali</p>
-
-            </div>
-
-            <div class="info-box">
-
-                <h3>Degree</h3>
-
-                <p>BS Computer Science</p>
-
-            </div>
-
-            <div class="info-box">
-
-                <h3>University</h3>
-
-                <p>NUML Faisalabad</p>
-
-            </div>
-
-            <div class="info-box">
-
-                <h3>CGPA</h3>
-
-                <p>3.56 / 4.00</p>
-
-            </div>
-
-            <div class="info-box">
-
-                <h3>Languages</h3>
-
-                <p>English, Urdu, Basic Chinese</p>
-
-            </div>
-
-            <div class="info-box">
-
-                <h3>Career Goal</h3>
-
-                <p>AI Software Engineer & Researcher</p>
-
-            </div>
-
+          <div class="info-card" data-reveal>
+            <span class="info-card-label">Target Opportunities</span>
+            <p class="info-card-value">Research &amp; Engineering</p>
+            <p class="info-card-sub">Graduate study, internships &amp; developer roles</p>
+          </div>
         </div>
 
+        <section class="section-tight" aria-labelledby="languages-heading">
+          <div class="section-head" data-reveal>
+            <div>
+              <h2 id="languages-heading">Languages</h2>
+              <p>Communication skills across academic, technical, and multilingual contexts.</p>
+            </div>
+          </div>
+
+          <div class="cert-grid">
+            <article class="card cert-card" data-reveal>
+              <span class="badge-status badge-completed">Native</span>
+              <h3>Urdu</h3>
+              <p class="hero-intro" style="margin-block-start: 0; font-size: 0.94rem;">
+                Native fluency in spoken and written communication.
+              </p>
+            </article>
+
+            <article class="card cert-card" data-reveal>
+              <span class="badge-status badge-completed">B1 / B2 (Self-Assessed)</span>
+              <h3>English</h3>
+              <p class="hero-intro" style="margin-block-start: 0; font-size: 0.94rem;">
+                University proficiency letter available from NUML (medium of instruction: English). Self-assessed CEFR
+                B1/B2 skills.
+              </p>
+            </article>
+
+            <article class="card cert-card" data-reveal>
+              <span class="badge-status badge-note">Elementary (A1)</span>
+              <h3>Chinese</h3>
+              <p class="hero-intro" style="margin-block-start: 0; font-size: 0.94rem;">
+                Elementary proficiency (A1); completed a 3-credit-hour Chinese language course at NUML.
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
     </section>
+  </main>
 
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Muhammad Hussain Ali</strong>
+        <p>© <span data-year>2026</span> Muhammad Hussain Ali. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a></li>
+        <li><a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer">Source Repo</a></li>
+      </ul>
+    </div>
+  </footer>
 
-    <footer>
-
-        <p>
-
-            © 2026 Muhammad Hussain Ali
-
-            <br>
-
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-    <!-- JavaScript -->
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 
 </html>

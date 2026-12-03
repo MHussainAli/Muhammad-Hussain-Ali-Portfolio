@@ -2,183 +2,433 @@
 <html lang="en">
 
 <head>
-
-    <!-- ==========================================
-                BASIC SETTINGS
-    =========================================== -->
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Projects | Muhammad Hussain Ali</title>
-
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (e) {}
+  </script>
+  <title>Projects | Muhammad Hussain Ali</title>
+  <meta name="description"
+    content="Featured AI, Computer Vision, Deep Learning, Pose Estimation, and Full-Stack projects by Muhammad Hussain Ali.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ==========================================
-                    HEADER
-    =========================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-mark" aria-hidden="true">MHA</span>
+        <span>Hussain Ali</span>
+      </a>
 
-    <header>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span>Menu</span>
+          </button>
 
-        <a href="index.html" class="logo">
-
-            Portfolio.
-
-        </a>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="education.html">Education</a></li>
-
-                <li><a href="skills.html">Skills</a></li>
-
-                <li><a href="experience.html">Experience</a></li>
-
-                <li><a href="projects.html" class="active">Projects</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </nav>
 
-    </header>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-option-dark">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span class="theme-label">Dark</span>
+          </span>
+          <span class="theme-option-light">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span class="theme-label">Light</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- ==========================================
-                PROJECTS SECTION
-    =========================================== -->
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <header class="page-header" data-reveal>
+          <span class="eyebrow">Engineering &amp; Research Portfolio</span>
+          <h1>Featured Projects</h1>
+          <p>
+            Applied systems spanning intelligent surveillance, YOLO-based object detection, human pose estimation,
+            classical AI/ML, and full-stack web &amp; mobile engineering.
+          </p>
+        </header>
 
-    <section class="projects-page">
-
-        <h1>Projects</h1>
-
-        <p class="projects-intro">
-
-            Here are some of the academic and practical projects
-            that demonstrate my skills in Artificial Intelligence,
-            Computer Vision and Frontend Development.
-
-        </p>
-
-        <!-- ==========================================
-                    PROJECT CARD
-        =========================================== -->
-
-        <div class="project-card">
-
-            <!-- Project Image -->
-
-            <div class="project-image">
-
-                <img src="images/project1.png" alt="AI Smart Surveillance System">
-
-            </div>
-
-            <!-- Project Details -->
-
-            <div class="project-details">
-
-                <h2>
-
-                    AI Smart Surveillance System
-
-                </h2>
-
-                <p>
-
-                    A Computer Vision based Final Year Project designed
-                    for the Textile Industry.
-
-                    The system monitors live camera feeds and detects
-                    security threats using Artificial Intelligence.
-
-                </p>
-
-                <h3>Technologies Used</h3>
-
-                <ul>
-
-                    <li>Python</li>
-
-                    <li>YOLO</li>
-
-                    <li>Computer Vision</li>
-
-                    <li>HTML</li>
-
-                    <li>CSS</li>
-
-                    <li>JavaScript</li>
-
-                </ul>
-
-                <h3>Main Features</h3>
-
-                <ul>
-
-                    <li>Authorized & Unauthorized Person Detection</li>
-
-                    <li>Fire & Smoke Detection</li>
-
-                    <li>Human Fall Detection</li>
-
-                    <li>Fight Detection</li>
-
-                    <li>Machine Status Detection</li>
-
-                </ul>
-
-            </div>
-
+        <div class="filter-bar" role="group" aria-label="Filter projects by category" data-reveal>
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Projects (7)</button>
+          <button class="filter-btn" type="button" data-filter="cv" aria-pressed="false">AI &amp; Computer Vision</button>
+          <button class="filter-btn" type="button" data-filter="ml" aria-pressed="false">Deep Learning &amp; ML</button>
+          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Web</button>
         </div>
 
+        <div class="projects-grid">
+          <!-- Project 1: AISS -->
+          <article id="aiss" class="card project-card" data-category="cv fullstack" data-reveal>
+            <div class="project-media">
+              <img src="images/project-aiss.svg" alt="AI Smart Surveillance System architecture preview" width="640" height="400">
+            </div>
+            <div class="project-content">
+              <span class="project-category">Final Year Project • AI • Computer Vision</span>
+              <h2 class="project-title">AI Smart Surveillance System (AISS)</h2>
+              <p class="project-desc">
+                A smart surveillance platform designed for industrial environments such as textile factories to unify
+                workplace safety monitoring, access verification, and equipment activity tracking.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Face recognition, person identification, and unauthorized intrusion detection.</li>
+                <li>Human fall detection, fighting detection, and fire &amp; smoke detection.</li>
+                <li>Visual machine monitoring (running, idle, and stopped states).</li>
+                <li>Automatic alert generation, evidence/snapshot management, web dashboard, Flutter mobile frontend, and Socket.IO real-time communication.</li>
+              </ul>
+
+              <div class="project-note">
+                <strong>Scope Note:</strong> Some detection modules utilize hosted Roboflow inference APIs alongside
+                YOLO-based inference. The Flutter mobile application frontend is complete, while its mobile backend
+                integration is still under development.
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Mongoose</span>
+                <span class="tag">Roboflow APIs</span>
+                <span class="tag">YOLO Inference</span>
+                <span class="tag">face-api.js</span>
+                <span class="tag">Sharp</span>
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Socket.IO</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-active">Final Year Project</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>GitHub Profile</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: YOLOX -->
+          <article id="yolox" class="card project-card" data-category="cv ml" data-reveal>
+            <div class="project-media">
+              <img src="images/project-yolox.svg" alt="YOLOX Person Fall and Fighting Detection pipeline preview" width="640" height="400" loading="lazy">
+            </div>
+            <div class="project-content">
+              <span class="project-category">Deep Learning • Model Training</span>
+              <h2 class="project-title">YOLOX-Based Person, Fall and Fighting Detection</h2>
+              <p class="project-desc">
+                Model training and experimentation project focused on human activity recognition and safety-oriented
+                detection classes using the YOLOX architecture.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Worked with YOLOX models for person, human fall, and fighting detection.</li>
+                <li>Prepared and organized object detection datasets sourced from Kaggle (including annotation handling).</li>
+                <li>Conducted model training, testing, and evaluation experiments across target classes.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">YOLOX</span>
+                <span class="tag">Kaggle Datasets</span>
+                <span class="tag">Object Detection</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-completed">Model Experiments</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>GitHub Profile</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Smart Parking AI -->
+          <article id="smart-parking" class="card project-card" data-category="cv" data-reveal>
+            <div class="project-media">
+              <img src="images/project-parking.svg" alt="Smart Parking AI polygon occupancy detection preview" width="640" height="400" loading="lazy">
+            </div>
+            <div class="project-content">
+              <span class="project-category">Artificial Intelligence • Object Detection</span>
+              <h2 class="project-title">Smart Parking AI</h2>
+              <p class="project-desc">
+                Computer vision parking analytics system that detects vehicles in uploaded images and recorded videos,
+                mapping them to custom parking-space polygons.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Detects vehicles using YOLO11 across uploaded images and recorded video streams.</li>
+                <li>Maps detections to user-defined parking-space polygons to classify occupied vs. available spaces.</li>
+                <li>Applies temporal majority voting to stabilize occupancy classification across frames.</li>
+                <li>Provides parking analytics and structured data export.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">YOLO11</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">FFmpeg</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-completed">Open Source</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli/Smart_parking_System" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>View Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: AI Personal Gym Trainer -->
+          <article id="gym-trainer" class="card project-card" data-category="cv fullstack" data-reveal>
+            <div class="project-media">
+              <img src="images/project-gym.svg" alt="AI Personal Gym Trainer MediaPipe pose estimation preview" width="640" height="400" loading="lazy">
+            </div>
+            <div class="project-content">
+              <span class="project-category">AI • Human Pose Estimation</span>
+              <h2 class="project-title">AI Personal Gym Trainer</h2>
+              <p class="project-desc">
+                Browser-accessible fitness assistant that tracks body pose landmarks, computes joint angles, and logs
+                workout repetitions with progress visualization.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Tracks body movements and posture landmarks using MediaPipe.</li>
+                <li>Calculates real-time joint angles from skeletal keypoints.</li>
+                <li>Counts exercise repetitions for bicep curls, squats, and push-ups.</li>
+                <li>Stores workout records in SQLite with progress visualization.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">MediaPipe</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">JavaScript</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-completed">Open Source</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli/AI_Personal_Gym_Trainer" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>View Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: TailorAI -->
+          <article id="tailorai" class="card project-card" data-category="cv fullstack" data-reveal>
+            <div class="project-media">
+              <img src="images/project-tailorai.svg" alt="TailorAI Virtual Shirt Try-On 2D affine transform preview" width="640" height="400" loading="lazy">
+            </div>
+            <div class="project-content">
+              <span class="project-category">Computer Vision • Web Application</span>
+              <h2 class="project-title">TailorAI – Virtual Shirt Try-On</h2>
+              <p class="project-desc">
+                Client-side virtual try-on web application and PWA that fits garment overlays to user posture directly
+                in the browser without server video uploads.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Uses MediaPipe Pose Landmarker to anchor garment position, scale, and rotation.</li>
+                <li>Supports both live webcam mode and uploaded photographs.</li>
+                <li>Applies 2D affine transformations rendered smoothly on HTML5 Canvas 2D.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">JavaScript</span>
+                <span class="tag">MediaPipe Pose Landmarker</span>
+                <span class="tag">Canvas 2D</span>
+                <span class="tag">PWA</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-completed">Open Source</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli/Shirt_Try_On_Body" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>View Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Face Recognition Attendance System -->
+          <article id="face-attendance" class="card project-card" data-category="fullstack cv" data-reveal>
+            <div class="project-media">
+              <img src="images/project-attendance.svg" alt="Face Recognition Attendance System preview" width="640" height="400" loading="lazy">
+            </div>
+            <div class="project-content">
+              <span class="project-category">Full-Stack Development • AI Integration</span>
+              <h2 class="project-title">Face Recognition Attendance System</h2>
+              <p class="project-desc">
+                Full-stack attendance management application with webcam capture, authentication, historical attendance
+                records, and real-time security alerts.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Face recognition-based attendance logging and attendance history tracking.</li>
+                <li>JWT-based user authentication and protected endpoints.</li>
+                <li>Real-time Socket.IO alerts when unrecognized faces are detected.</li>
+              </ul>
+
+              <div class="project-note">
+                <strong>API Note:</strong> This application integrates the hosted Luxand.cloud face-recognition API; it
+                does not use a custom-trained face recognition model.
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Socket.IO</span>
+                <span class="tag">Luxand.cloud API</span>
+                <span class="tag">JWT</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-completed">Open Source</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli/face-recognition-attendance-system" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>View Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: AI Decision Studio -->
+          <article id="decision-studio" class="card project-card" data-category="ml" data-reveal>
+            <div class="project-media">
+              <img src="images/project-decision-studio.svg" alt="AI Decision Studio search and machine learning lab preview" width="640" height="400" loading="lazy">
+            </div>
+            <div class="project-content">
+              <span class="project-category">Artificial Intelligence • Machine Learning</span>
+              <h2 class="project-title">AI Decision Studio</h2>
+              <p class="project-desc">
+                Interactive Streamlit application demonstrating classical Artificial Intelligence algorithms alongside
+                introductory Machine Learning methods and a NumPy neural network.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Search &amp; Reasoning: BFS, DFS, Uniform Cost Search, Greedy Search, A*, Minimax with Alpha-Beta pruning, and Constraint Satisfaction Problems.</li>
+                <li>Machine Learning: K-Nearest Neighbors, Naive Bayes, Linear Regression, and K-Means clustering.</li>
+                <li>Deep Learning Foundations: NumPy-based XOR neural network built from scratch.</li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">Scikit-learn</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge-status badge-completed">Open Source</span>
+                <a class="btn btn-ghost" href="https://github.com/MHussainAli/6th_semester_project_AI" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>View Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <section class="section-tight" aria-labelledby="academic-projects-heading">
+          <div class="section-head" data-reveal>
+            <div>
+              <h2 id="academic-projects-heading">Additional Academic Projects</h2>
+              <p>Semester coursework projects across compilers, graphics, operating systems, databases, and OOP.</p>
+            </div>
+            <a href="https://github.com/MHussainAli?tab=repositories" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github" aria-hidden="true"></i>
+              <span>Browse GitHub Repositories</span>
+            </a>
+          </div>
+
+          <div class="academic-grid">
+            <div class="academic-item" data-reveal>
+              <h3>Compiler Construction Studio</h3>
+              <p>Python • Lexical &amp; Syntax Analysis</p>
+            </div>
+            <div class="academic-item" data-reveal>
+              <h3>GraphicsLab Pro</h3>
+              <p>C++17 • raylib</p>
+            </div>
+            <div class="academic-item" data-reveal>
+              <h3>OS Resource Manager</h3>
+              <p>C++17 • Operating Systems</p>
+            </div>
+            <div class="academic-item" data-reveal>
+              <h3>University &amp; Campus Systems</h3>
+              <p>PHP • MySQL • DBMS</p>
+            </div>
+            <div class="academic-item" data-reveal>
+              <h3>E-Cart Web Application</h3>
+              <p>Java • JSP • MySQL</p>
+            </div>
+            <div class="academic-item" data-reveal>
+              <h3>Hospital DSA &amp; Smart Bank Systems</h3>
+              <p>C++ • Java Swing</p>
+            </div>
+          </div>
+        </section>
+      </div>
     </section>
+  </main>
 
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Muhammad Hussain Ali</strong>
+        <p>© <span data-year>2026</span> Muhammad Hussain Ali. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a></li>
+        <li><a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer">Source Repo</a></li>
+      </ul>
+    </div>
+  </footer>
 
-    <footer>
-
-        <p>
-
-            © 2026 Muhammad Hussain Ali
-
-            <br>
-
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 
 </html>

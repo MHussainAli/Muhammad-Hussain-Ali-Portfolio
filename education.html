@@ -2,210 +2,227 @@
 <html lang="en">
 
 <head>
-
-    <!-- ==========================================
-                    BASIC SETTINGS
-    =========================================== -->
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Education | Muhammad Hussain Ali</title>
-
-    <!-- Google Font -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (e) {}
+  </script>
+  <title>Education &amp; Certifications | Muhammad Hussain Ali</title>
+  <meta name="description"
+    content="Academic background, coursework, certifications, and language proficiencies of Muhammad Hussain Ali.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ==========================================
-                    HEADER
-    =========================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-mark" aria-hidden="true">MHA</span>
+        <span>Hussain Ali</span>
+      </a>
 
-    <header>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span>Menu</span>
+          </button>
 
-        <a href="index.html" class="logo">
-
-            Portfolio.
-
-        </a>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="education.html" class="active">Education</a></li>
-
-                <li><a href="skills.html">Skills</a></li>
-
-                <li><a href="experience.html">Experience</a></li>
-
-                <li><a href="projects.html">Projects</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html" class="active" aria-current="page">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </nav>
 
-    </header>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-option-dark">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span class="theme-label">Dark</span>
+          </span>
+          <span class="theme-option-light">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span class="theme-label">Light</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
 
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <header class="page-header" data-reveal>
+          <span class="eyebrow">Academic Record</span>
+          <h1>Education &amp; Certifications</h1>
+          <p>
+            Formal Computer Science degree foundation, core coursework, and verified technical training programs.
+          </p>
+        </header>
 
-    <!-- ==========================================
-                EDUCATION SECTION
-    =========================================== -->
-
-    <section class="education-page">
-
-        <h1>My Education</h1>
-
-        <p class="education-intro">
-
-            My educational journey reflects my passion for learning,
-            problem-solving, and continuous improvement in Computer Science
-            and Software Engineering.
-
-        </p>
-
-
-        <!-- ===============================
-                EDUCATION CARD 1
-        ================================ -->
-
-        <div class="education-card">
-
-            <div class="education-year">
-
-                2023 - 2027
-
+        <div class="timeline">
+          <article class="card timeline-card" data-reveal>
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-title">Bachelor of Science in Computer Science (BSCS)</h2>
+                <p class="timeline-org">National University of Modern Languages (NUML), Faisalabad Campus, Pakistan</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="badge-status badge-active">8th Semester</span>
+                <span class="timeline-date">Feb 2023 – Jan 2027 (Expected)</span>
+              </div>
             </div>
 
-            <div class="education-details">
+            <div class="timeline-body">
+              <p><strong>CGPA:</strong> 3.57 / 4.00</p>
+              <p>
+                Pursuing an undergraduate degree in Computer Science with a strong focus on Artificial Intelligence,
+                Computer Vision, Object Detection, and Full-Stack Software Development.
+              </p>
+              <div>
+                <p style="margin-block-end: 0.55rem;"><strong>Relevant Coursework:</strong></p>
+                <div class="tag-list">
+                  <span class="tag">Artificial Intelligence</span>
+                  <span class="tag">Data Structures &amp; Algorithms</span>
+                  <span class="tag">Advanced DBMS</span>
+                  <span class="tag">Operating Systems</span>
+                  <span class="tag">Computer Networks</span>
+                  <span class="tag">Compiler Construction</span>
+                  <span class="tag">Computer Graphics</span>
+                </div>
+              </div>
+            </div>
+          </article>
 
-                <h2>
-
-                    Bachelor of Science in Computer Science
-
-                </h2>
-
-                <h3>
-
-                    National University of Modern Languages (NUML)
-
-                </h3>
-
-                <p>
-
-                    Faisalabad Campus
-
-                </p>
-
-                <p>
-
-                    Current CGPA : <strong>3.56 / 4.00</strong>
-
-                </p>
-
-                <p>
-
-                    Currently in the 8th Semester with practical experience
-                    in Frontend Development, Quality Assurance,
-                    Artificial Intelligence, and Computer Vision.
-
-                </p>
-
+          <article class="card timeline-card" data-reveal>
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-title">FSc Pre-Medical</h2>
+                <p class="timeline-org">Punjab Group of Colleges, Alipur, Pakistan</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="badge-status badge-completed">Grade A</span>
+                <span class="timeline-date">Sep 2019 – Aug 2022</span>
+              </div>
             </div>
 
+            <div class="timeline-body">
+              <p>
+                Completed higher secondary education with Grade A, building analytical discipline in science before
+                transitioning to Computer Science.
+              </p>
+            </div>
+          </article>
         </div>
 
-
-        <!-- ===============================
-                EDUCATION CARD 2
-        ================================ -->
-
-        <div class="education-card">
-
-            <div class="education-year">
-
-                2020 - 2023
-
+        <section class="section-tight" aria-labelledby="certifications-heading">
+          <div class="section-head" data-reveal>
+            <div>
+              <h2 id="certifications-heading">Certifications &amp; Training</h2>
+              <p>Practical industry certifications and specialized computer vision coursework.</p>
             </div>
+          </div>
 
-            <div class="education-details">
+          <div class="cert-grid">
+            <article class="card cert-card" data-reveal>
+              <span class="timeline-date" style="justify-self: start;">11 Nov 2026</span>
+              <h3>CVZone Academy Courses (100% Completed)</h3>
+              <p class="cert-issuer">CVZone Academy</p>
+              <ul class="bullet-list" style="margin-block-start: 0.35rem;">
+                <li>Object Detection</li>
+                <li>Introduction to Computer Vision</li>
+                <li>Introduction to Python</li>
+              </ul>
+            </article>
 
-                <h2>
+            <article class="card cert-card" data-reveal>
+              <span class="timeline-date" style="justify-self: start;">20 Sep 2025</span>
+              <h3>QA Tester Certificate</h3>
+              <p class="cert-issuer">Impulsive Soft</p>
+              <p style="color: var(--text-muted); font-size: 0.94rem;">
+                Awarded following hands-on mobile application manual testing, test case execution, and Jira issue
+                tracking during the QA internship.
+              </p>
+            </article>
 
-                    FSc (Pre-Medical)
+            <article class="card cert-card" data-reveal>
+              <span class="timeline-date" style="justify-self: start;">12 Feb 2025</span>
+              <h3>Android App Development Certificate</h3>
+              <p class="cert-issuer">Tech Hub</p>
+              <p style="color: var(--text-muted); font-size: 0.94rem;">
+                Completed structured training in Android application development using Java and Android Studio.
+              </p>
+            </article>
+          </div>
+        </section>
 
-                </h2>
-
-                <h3>
-
-                    Board of Intermediate & Secondary Education
-
-                </h3>
-
-                <p>
-
-                    Grade : <strong>B</strong>
-
-                </p>
-
-                <p>
-
-                    Built a strong academic foundation in Biology,
-                    Chemistry, Physics, and Mathematics before
-                    transitioning into Computer Science.
-
-                </p>
-
+        <section class="section-tight" aria-labelledby="edu-languages-heading">
+          <div class="section-head" data-reveal>
+            <div>
+              <h2 id="edu-languages-heading">Language Proficiency</h2>
             </div>
-
-        </div>
-
+          </div>
+          <div class="cert-grid">
+            <div class="card cert-card" data-reveal>
+              <span class="badge-status badge-completed" style="justify-self: start;">Native</span>
+              <h3>Urdu</h3>
+              <p style="color: var(--text-muted); font-size: 0.93rem;">Native speaker and writer.</p>
+            </div>
+            <div class="card cert-card" data-reveal>
+              <span class="badge-status badge-completed" style="justify-self: start;">B1 / B2 (Self-Assessed)</span>
+              <h3>English</h3>
+              <p style="color: var(--text-muted); font-size: 0.93rem;">
+                University proficiency letter available (NUML); medium of instruction is English.
+              </p>
+            </div>
+            <div class="card cert-card" data-reveal>
+              <span class="badge-status badge-note" style="justify-self: start;">Elementary (A1)</span>
+              <h3>Chinese</h3>
+              <p style="color: var(--text-muted); font-size: 0.93rem;">
+                Completed a 3-credit-hour Chinese language course at NUML.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
     </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Muhammad Hussain Ali</strong>
+        <p>© <span data-year>2026</span> Muhammad Hussain Ali. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a></li>
+        <li><a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer">Source Repo</a></li>
+      </ul>
+    </div>
+  </footer>
 
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
-
-    <footer>
-
-        <p>
-
-            © 2026 Muhammad Hussain Ali
-
-            <br>
-
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 
 </html>

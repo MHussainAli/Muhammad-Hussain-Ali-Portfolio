@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="aiss-title">
+  <title id="aiss-title">AI Smart Surveillance System Architecture and Detection Preview</title>
+  <defs>
+    <linearGradient id="bg-aiss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <pattern id="grid-aiss" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e3a5f" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-aiss)"/>
+  <rect width="640" height="400" rx="16" fill="url(#grid-aiss)"/>
+  <!-- Top HUD bar -->
+  <rect x="24" y="22" width="592" height="40" rx="10" fill="#0f1b2e" stroke="#234268"/>
+  <circle cx="46" cy="42" r="5" fill="#22c55e"/>
+  <text x="60" y="47" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">AISS • Industrial Vision Monitor</text>
+  <rect x="466" y="30" width="136" height="24" rx="6" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="534" y="46" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="600">SOCKET.IO LIVE</text>
+
+  <!-- Camera feed panels -->
+  <rect x="24" y="78" width="368" height="224" rx="12" fill="#09111e" stroke="#254061"/>
+  <text x="40" y="100" fill="#94a3b8" font-family="monospace" font-size="11">CAM-01 • TEXTILE FLOOR</text>
+  <!-- Authorized person box -->
+  <rect x="54" y="124" width="84" height="148" rx="6" fill="#22c55e" fill-opacity="0.08" stroke="#22c55e" stroke-width="2"/>
+  <rect x="54" y="106" width="84" height="18" rx="4" fill="#22c55e"/>
+  <text x="96" y="119" text-anchor="middle" fill="#052e16" font-family="monospace" font-size="10" font-weight="700">VERIFIED ID</text>
+  <circle cx="96" cy="158" r="14" fill="none" stroke="#86efac" stroke-width="2"/>
+  <path d="M74 226 C74 195 118 195 118 226" fill="none" stroke="#86efac" stroke-width="2"/>
+
+  <!-- Alert box: Fire / Smoke or Intrusion -->
+  <rect x="164" y="138" width="102" height="118" rx="6" fill="#f59e0b" fill-opacity="0.08" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="164" y="120" width="102" height="18" rx="4" fill="#f59e0b"/>
+  <text x="215" y="133" text-anchor="middle" fill="#451a03" font-family="monospace" font-size="10" font-weight="700">SAFETY ZONE</text>
+  <path d="M215 170 L237 212 L193 212 Z" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="215" y1="184" x2="215" y2="198" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="215" cy="205" r="1.8" fill="#fbbf24"/>
+
+  <!-- Machine monitoring box -->
+  <rect x="288" y="148" width="84" height="122" rx="6" fill="#38bdf8" fill-opacity="0.08" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="288" y="130" width="84" height="18" rx="4" fill="#38bdf8"/>
+  <text x="330" y="143" text-anchor="middle" fill="#082f49" font-family="monospace" font-size="10" font-weight="700">LOOM: RUN</text>
+  <rect x="304" y="176" width="52" height="62" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <circle cx="330" cy="207" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+
+  <!-- Right side event modules -->
+  <rect x="408" y="78" width="208" height="224" rx="12" fill="#0f1b2e" stroke="#234268"/>
+  <text x="424" y="102" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Detection Modules</text>
+  <g font-family="system-ui, sans-serif" font-size="11.5">
+    <rect x="424" y="116" width="176" height="30" rx="7" fill="#172842"/>
+    <circle cx="440" cy="131" r="4" fill="#22c55e"/>
+    <text x="452" y="135" fill="#cbd5e1">Face Recognition</text>
+
+    <rect x="424" y="154" width="176" height="30" rx="7" fill="#172842"/>
+    <circle cx="440" cy="169" r="4" fill="#f59e0b"/>
+    <text x="452" y="173" fill="#cbd5e1">Fall &amp; Fighting Alert</text>
+
+    <rect x="424" y="192" width="176" height="30" rx="7" fill="#172842"/>
+    <circle cx="440" cy="207" r="4" fill="#ef4444"/>
+    <text x="452" y="211" fill="#cbd5e1">Fire &amp; Smoke Check</text>
+
+    <rect x="424" y="230" width="176" height="30" rx="7" fill="#172842"/>
+    <circle cx="440" cy="245" r="4" fill="#38bdf8"/>
+    <text x="452" y="249" fill="#cbd5e1">Machine Motion State</text>
+
+    <text x="424" y="284" fill="#94a3b8" font-size="10.5">Snapshots • Web &amp; Flutter App</text>
+  </g>
+
+  <!-- Bottom status bar -->
+  <rect x="24" y="318" width="592" height="56" rx="10" fill="#0f1b2e" stroke="#234268"/>
+  <text x="42" y="343" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700">STACK</text>
+  <text x="42" y="361" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Node.js • Express • MongoDB • Roboflow APIs • YOLO • face-api.js • Flutter</text>
+</svg>

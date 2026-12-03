@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="attendance-title">
+  <title id="attendance-title">Face Recognition Attendance System Preview</title>
+  <defs>
+    <linearGradient id="bg-att" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1320"/>
+      <stop offset="100%" stop-color="#17253b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-att)"/>
+  <rect x="24" y="22" width="592" height="40" rx="10" fill="#121e31" stroke="#283d5b"/>
+  <text x="42" y="47" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Face Recognition Attendance System</text>
+  <rect x="476" y="30" width="126" height="24" rx="6" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e" stroke-opacity="0.45"/>
+  <text x="539" y="46" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="11" font-weight="600">JWT + SOCKET.IO</text>
+
+  <!-- Webcam Recognition Frame -->
+  <rect x="24" y="78" width="276" height="232" rx="12" fill="#09111c" stroke="#283d5b"/>
+  <text x="42" y="102" fill="#94a3b8" font-family="monospace" font-size="11">WEBCAM CHECK-IN</text>
+  <!-- Corner reticles -->
+  <path d="M98 148 L98 130 L116 130 M208 130 L226 130 L226 148 M98 242 L98 260 L116 260 M208 260 L226 260 L226 242" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="162" cy="182" r="24" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M126 242 C126 212 198 212 198 242" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="86" y="274" width="152" height="22" rx="6" fill="#064e3b" stroke="#22c55e" stroke-opacity="0.6"/>
+  <text x="162" y="289" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="10.5">LUXAND.CLOUD MATCH</text>
+
+  <!-- Attendance Log & Real-time Alerts -->
+  <rect x="316" y="78" width="300" height="232" rx="12" fill="#121e31" stroke="#283d5b"/>
+  <text x="336" y="104" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Attendance &amp; Alert Stream</text>
+
+  <rect x="336" y="122" width="260" height="44" rx="8" fill="#182840"/>
+  <circle cx="354" cy="144" r="5" fill="#22c55e"/>
+  <text x="368" y="140" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Attendance Logged</text>
+  <text x="368" y="156" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Stored in MongoDB history</text>
+
+  <rect x="336" y="176" width="260" height="44" rx="8" fill="#2b1720" stroke="#f87171" stroke-opacity="0.45"/>
+  <circle cx="354" cy="198" r="5" fill="#ef4444"/>
+  <text x="368" y="194" fill="#fecaca" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Unrecognized Face Alert</text>
+  <text x="368" y="210" fill="#fca5a5" font-family="system-ui, sans-serif" font-size="11">Real-time Socket.IO notification</text>
+
+  <rect x="336" y="230" width="260" height="44" rx="8" fill="#182840"/>
+  <circle cx="354" cy="252" r="5" fill="#38bdf8"/>
+  <text x="368" y="248" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Auth &amp; Role Access</text>
+  <text x="368" y="264" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Protected with JWT sessions</text>
+
+  <rect x="24" y="324" width="592" height="50" rx="10" fill="#121e31" stroke="#283d5b"/>
+  <text x="42" y="354" fill="#cbd5e1" font-family="monospace" font-size="11.5">Node.js • Express.js • MongoDB • Socket.IO • Luxand.cloud API • JWT</text>
+</svg>

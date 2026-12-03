@@ -2,266 +2,188 @@
 <html lang="en">
 
 <head>
-
-    <!-- ==========================================
-                BASIC SETTINGS
-    =========================================== -->
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Skills | Muhammad Hussain Ali</title>
-
-    <!-- Google Font -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (e) {}
+  </script>
+  <title>Technical Skills | Muhammad Hussain Ali</title>
+  <meta name="description"
+    content="Technical skills of Muhammad Hussain Ali across Programming Languages, AI, Machine Learning, Computer Vision, Web & Mobile Development, and Databases & Tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ==========================================
-                    HEADER
-    =========================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-mark" aria-hidden="true">MHA</span>
+        <span>Hussain Ali</span>
+      </a>
 
-    <header>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span>Menu</span>
+          </button>
 
-        <a href="index.html" class="logo">
-
-            Portfolio.
-
-        </a>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="education.html">Education</a></li>
-
-                <li><a href="skills.html" class="active">Skills</a></li>
-
-                <li><a href="experience.html">Experience</a></li>
-
-                <li><a href="projects.html">Projects</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </nav>
 
-    </header>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-option-dark">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span class="theme-label">Dark</span>
+          </span>
+          <span class="theme-option-light">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span class="theme-label">Light</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- ==========================================
-                SKILLS SECTION
-    =========================================== -->
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <header class="page-header" data-reveal>
+          <span class="eyebrow">Technical Toolkit</span>
+          <h1>Technical Skills</h1>
+          <p>
+            Technologies and engineering fundamentals applied across AI/Computer Vision pipelines, academic research
+            prototypes, and full-stack web &amp; mobile applications.
+          </p>
+        </header>
 
-    <section class="skills-page">
-
-        <h1>Technical Skills</h1>
-
-        <p class="skills-intro">
-
-            Throughout my academic journey and practical experience,
-            I have developed strong technical skills in Frontend Development,
-            Programming, Artificial Intelligence, Quality Assurance,
-            and Software Development.
-
-        </p>
-
-        <!-- =======================================
-                FRONTEND DEVELOPMENT
-        ======================================== -->
-
-        <div class="skill-category">
-
-            <h2>
-
-                <i class="fas fa-code"></i>
-
-                Frontend Development
-
-            </h2>
-
-            <div class="skill-grid">
-
-                <div class="skill-card">HTML5</div>
-
-                <div class="skill-card">CSS3</div>
-
-                <div class="skill-card">JavaScript</div>
-
-                <div class="skill-card">React.js</div>
-
-                <div class="skill-card">Responsive Web Design</div>
-
-                <div class="skill-card">Git</div>
-
-                <div class="skill-card">GitHub</div>
-
+        <div class="skills-grid-categories">
+          <article class="card" data-reveal>
+            <div class="skill-group-header">
+              <span class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-terminal"></i></span>
+              <h2>Programming Languages</h2>
             </div>
+            <p class="skill-group-desc">
+              Core languages used for AI experimentation, backend APIs, web interfaces, mobile development, and systems
+              coursework.
+            </p>
+            <ul class="skill-items">
+              <li class="skill-pill">Python</li>
+              <li class="skill-pill">JavaScript</li>
+              <li class="skill-pill">C++</li>
+              <li class="skill-pill">Java</li>
+              <li class="skill-pill">PHP</li>
+              <li class="skill-pill">Dart</li>
+            </ul>
+          </article>
 
-        </div>
-
-
-        <!-- =======================================
-                PROGRAMMING
-        ======================================== -->
-
-        <div class="skill-category">
-
-            <h2>
-
-                <i class="fas fa-laptop-code"></i>
-
-                Programming Languages
-
-            </h2>
-
-            <div class="skill-grid">
-
-                <div class="skill-card">Python</div>
-
-                <div class="skill-card">JavaScript</div>
-
-                <div class="skill-card">Java</div>
-
-                <div class="skill-card">C++</div>
-
+          <article class="card" data-reveal>
+            <div class="skill-group-header">
+              <span class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-eye"></i></span>
+              <h2>AI, Machine Learning &amp; Computer Vision</h2>
             </div>
+            <p class="skill-group-desc">
+              Applied detection, pose tracking, classical AI search/ML algorithms, and model training &amp; evaluation
+              workflows.
+            </p>
+            <ul class="skill-items">
+              <li class="skill-pill">YOLO11 &amp; YOLOX</li>
+              <li class="skill-pill">Object Detection</li>
+              <li class="skill-pill">Computer Vision</li>
+              <li class="skill-pill">OpenCV</li>
+              <li class="skill-pill">MediaPipe</li>
+              <li class="skill-pill">Human Pose Estimation</li>
+              <li class="skill-pill">Image Processing</li>
+              <li class="skill-pill">Scikit-learn</li>
+              <li class="skill-pill">NumPy</li>
+              <li class="skill-pill">Classical Machine Learning</li>
+            </ul>
+          </article>
 
-        </div>
-
-
-        <!-- =======================================
-                AI
-        ======================================== -->
-
-        <div class="skill-category">
-
-            <h2>
-
-                <i class="fas fa-robot"></i>
-
-                Artificial Intelligence
-
-            </h2>
-
-            <div class="skill-grid">
-
-                <div class="skill-card">YOLO</div>
-
-                <div class="skill-card">Computer Vision</div>
-
-                <div class="skill-card">Object Detection</div>
-
-                <div class="skill-card">Image Processing</div>
-
+          <article class="card" data-reveal>
+            <div class="skill-group-header">
+              <span class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></span>
+              <h2>Web &amp; Mobile Development</h2>
             </div>
+            <p class="skill-group-desc">
+              Frontend and backend frameworks for responsive web apps, REST APIs, real-time sockets, and mobile UIs.
+            </p>
+            <ul class="skill-items">
+              <li class="skill-pill">HTML5</li>
+              <li class="skill-pill">CSS3</li>
+              <li class="skill-pill">Tailwind CSS</li>
+              <li class="skill-pill">React</li>
+              <li class="skill-pill">Node.js</li>
+              <li class="skill-pill">Express.js</li>
+              <li class="skill-pill">FastAPI</li>
+              <li class="skill-pill">Flutter</li>
+              <li class="skill-pill">Android Studio</li>
+            </ul>
+          </article>
 
-        </div>
-
-
-        <!-- =======================================
-                QUALITY ASSURANCE
-        ======================================== -->
-
-        <div class="skill-category">
-
-            <h2>
-
-                <i class="fas fa-bug"></i>
-
-                Quality Assurance
-
-            </h2>
-
-            <div class="skill-grid">
-
-                <div class="skill-card">Manual Testing</div>
-
-                <div class="skill-card">Jira</div>
-
-                <div class="skill-card">Bug Reporting</div>
-
-                <div class="skill-card">Test Cases</div>
-
+          <article class="card" data-reveal>
+            <div class="skill-group-header">
+              <span class="pillar-icon" aria-hidden="true"><i class="fa-solid fa-database"></i></span>
+              <h2>Databases &amp; Tools</h2>
             </div>
-
+            <p class="skill-group-desc">
+              Relational and document databases, version control, issue tracking, interactive data apps, and build tools.
+            </p>
+            <ul class="skill-items">
+              <li class="skill-pill">MySQL</li>
+              <li class="skill-pill">MongoDB</li>
+              <li class="skill-pill">SQLite</li>
+              <li class="skill-pill">Git &amp; GitHub</li>
+              <li class="skill-pill">Jira</li>
+              <li class="skill-pill">VS Code</li>
+              <li class="skill-pill">Streamlit</li>
+              <li class="skill-pill">CMake</li>
+            </ul>
+          </article>
         </div>
-
-
-        <!-- =======================================
-                TOOLS
-        ======================================== -->
-
-        <div class="skill-category">
-
-            <h2>
-
-                <i class="fas fa-tools"></i>
-
-                Development Tools
-
-            </h2>
-
-            <div class="skill-grid">
-
-                <div class="skill-card">VS Code</div>
-
-                <div class="skill-card">Android Studio</div>
-
-                <div class="skill-card">GitHub Desktop</div>
-
-                <div class="skill-card">Jira</div>
-
-            </div>
-
-        </div>
-
+      </div>
     </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Muhammad Hussain Ali</strong>
+        <p>© <span data-year>2026</span> Muhammad Hussain Ali. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a></li>
+        <li><a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer">Source Repo</a></li>
+      </ul>
+    </div>
+  </footer>
 
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
-
-    <footer>
-
-        <p>
-
-            © 2026 Muhammad Hussain Ali
-
-            <br>
-
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-    <!-- JavaScript -->
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 
 </html>

@@ -2,208 +2,214 @@
 <html lang="en">
 
 <head>
-
-    <!-- ==========================================
-            BASIC SETTINGS
-    =========================================== -->
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Contact | Muhammad Hussain Ali</title>
-
-    <!-- Google Font -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (e) {}
+  </script>
+  <title>Contact | Muhammad Hussain Ali</title>
+  <meta name="description"
+    content="Contact Muhammad Hussain Ali for research opportunities, graduate study inquiries, internships, and software development roles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ==========================================
-                HEADER
-    =========================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-mark" aria-hidden="true">MHA</span>
+        <span>Hussain Ali</span>
+      </a>
 
-    <header>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span>Menu</span>
+          </button>
 
-        <a href="index.html" class="logo">
-
-            Portfolio.
-
-        </a>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="education.html">Education</a></li>
-
-                <li><a href="skills.html">Skills</a></li>
-
-                <li><a href="experience.html">Experience</a></li>
-
-                <li><a href="projects.html">Projects</a></li>
-
-                <li><a href="contact.html" class="active">Contact</a></li>
-
-            </ul>
-
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+          </ul>
         </nav>
 
-    </header>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-option-dark">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span class="theme-label">Dark</span>
+          </span>
+          <span class="theme-option-light">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span class="theme-label">Light</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
 
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <header class="page-header" data-reveal>
+          <span class="eyebrow">Get in Touch</span>
+          <h1>Contact Me</h1>
+          <p>
+            Feel free to reach out regarding research collaborations, graduate studies, scholarship inquiries,
+            internships, or software engineering opportunities.
+          </p>
+        </header>
 
-    <!-- ==========================================
-                CONTACT SECTION
-    =========================================== -->
+        <div class="contact-grid">
+          <div class="card" data-reveal>
+            <h2 style="font-size: 1.3rem; font-weight: 700;">Direct Channels</h2>
+            <p style="margin-block-start: 0.45rem; color: var(--text-muted); font-size: 0.95rem;">
+              You can reach me directly by email, phone, or through my developer profiles below.
+            </p>
 
-    <section class="contact-page">
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+                  <div class="contact-row-text">
+                    <span>Email</span>
+                    <a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a>
+                  </div>
+                </div>
+                <button class="copy-btn" type="button" data-copy="hussainbinfarooque@gmail.com">Copy</button>
+              </div>
 
-        <h1>Contact Me</h1>
+              <div class="contact-row">
+                <div class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true"><i class="fas fa-phone"></i></span>
+                  <div class="contact-row-text">
+                    <span>Phone</span>
+                    <a href="tel:+923019199526">+92 301 919 9526</a>
+                  </div>
+                </div>
+              </div>
 
-        <p class="contact-intro">
+              <div class="contact-row">
+                <div class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true"><i class="fas fa-location-dot"></i></span>
+                  <div class="contact-row-text">
+                    <span>Location</span>
+                    <strong>Faisalabad, Punjab, Pakistan</strong>
+                  </div>
+                </div>
+              </div>
 
-            Feel free to contact me for internships,
-            collaborations, projects or scholarship opportunities.
+              <div class="contact-row">
+                <div class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true"><i class="fab fa-github"></i></span>
+                  <div class="contact-row-text">
+                    <span>GitHub</span>
+                    <a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">github.com/MHussainAli</a>
+                  </div>
+                </div>
+              </div>
 
-        </p>
-
-        <div class="contact-container">
-
-            <!-- Contact Information -->
-
-            <div class="contact-info-box">
-
-                <h2>Contact Information</h2>
-
-                <p>
-
-                    <i class="fas fa-user"></i>
-
-                    Muhammad Hussain Ali
-
-                </p>
-
-                <p>
-
-                    <i class="fas fa-envelope"></i>
-
-                    hussainbinfarooque@gmail.com
-
-                </p>
-
-                <p>
-
-                    <i class="fas fa-phone"></i>
-
-                    +92 301 9199526
-
-                </p>
-
-                <p>
-
-                    <i class="fas fa-location-dot"></i>
-
-                    Faisalabad, Pakistan
-
-                </p>
-
-                <p>
-
-                    <i class="fab fa-github"></i>
-
-                    Your GitHub Profile
-
-                </p>
-
-                <p>
-
-                    <i class="fab fa-linkedin"></i>
-
-                    Your LinkedIn Profile
-
-                </p>
-
+              <div class="contact-row">
+                <div class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true"><i class="fab fa-linkedin"></i></span>
+                  <div class="contact-row-text">
+                    <span>LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">
+                      Muhammad Hussain Ali
+                    </a>
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <!-- Contact Form -->
-
-            <div class="contact-form">
-
-                <form>
-
-                    <input type="text"
-                        placeholder="Your Name"
-                        required>
-
-                    <input type="email"
-                        placeholder="Your Email"
-                        required>
-
-                    <input type="text"
-                        placeholder="Subject"
-                        required>
-
-                    <textarea
-                        rows="6"
-                        placeholder="Your Message"
-                        required>
-                    </textarea>
-
-                    <button type="submit">
-
-                        Send Message
-
-                    </button>
-
-                </form>
-
+            <div class="hero-actions" style="margin-block-start: 1.4rem;">
+              <a href="files/Muhammad_Hussain_Ali_CV.pdf" download="Muhammad_Hussain_Ali_CV.pdf" class="btn">
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Download CV</span>
+              </a>
+              <a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span>Portfolio Repo</span>
+              </a>
             </div>
+          </div>
 
+          <div class="card" data-reveal>
+            <h2 style="font-size: 1.3rem; font-weight: 700;">Compose an Email</h2>
+            <p style="margin-block-start: 0.45rem; color: var(--text-muted); font-size: 0.95rem;">
+              Fill in your details below to open a pre-filled message in your default email client.
+            </p>
+
+            <form class="form-stack" id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" name="name" type="text" placeholder="Dr. / Recruiter Name" autocomplete="name" required>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Your Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject">Subject</label>
+                <input id="contact-subject" name="subject" type="text" placeholder="Research Opportunity / Internship / Project Inquiry" required>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn">
+                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                <span>Open in Email Client</span>
+              </button>
+
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
         </div>
-
+      </div>
     </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Muhammad Hussain Ali</strong>
+        <p>© <span data-year>2026</span> Muhammad Hussain Ali. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a></li>
+        <li><a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer">Source Repo</a></li>
+      </ul>
+    </div>
+  </footer>
 
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
-
-    <footer>
-
-        <p>
-
-            © 2026 Muhammad Hussain Ali
-
-            <br>
-
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="gym-title">
+  <title id="gym-title">AI Personal Gym Trainer MediaPipe Pose Estimation Preview</title>
+  <defs>
+    <linearGradient id="bg-gym" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1420"/>
+      <stop offset="100%" stop-color="#14293d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-gym)"/>
+  <rect x="24" y="22" width="592" height="40" rx="10" fill="#111e2e" stroke="#243b55"/>
+  <text x="42" y="47" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">AI Personal Gym Trainer • MediaPipe Pose Estimation</text>
+  <rect x="488" y="30" width="114" height="24" rx="6" fill="#06b6d4" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <text x="545" y="46" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="11" font-weight="600">ANGLE TRACKER</text>
+
+  <!-- Pose skeleton viewport -->
+  <rect x="24" y="78" width="330" height="232" rx="12" fill="#09111b" stroke="#243b55"/>
+  <text x="42" y="102" fill="#94a3b8" font-family="monospace" font-size="11">POSE LANDMARKS • JOINT ANGLES</text>
+
+  <!-- Skeleton lines -->
+  <circle cx="176" cy="128" r="14" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="176" y1="142" x2="176" y2="215" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="142" y1="160" x2="210" y2="160" stroke="#38bdf8" stroke-width="3"/>
+  <!-- Left arm -->
+  <line x1="142" y1="160" x2="122" y2="205" stroke="#22d3ee" stroke-width="3"/>
+  <line x1="122" y1="205" x2="146" y2="168" stroke="#22c55e" stroke-width="3.5"/>
+  <!-- Right arm -->
+  <line x1="210" y1="160" x2="235" y2="208" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="235" y1="208" x2="246" y2="246" stroke="#38bdf8" stroke-width="3"/>
+  <!-- Legs -->
+  <line x1="176" y1="215" x2="152" y2="262" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="152" y1="262" x2="148" y2="294" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="176" y1="215" x2="200" y2="262" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="200" y1="262" x2="206" y2="294" stroke="#38bdf8" stroke-width="3"/>
+
+  <!-- Angle arc at elbow -->
+  <path d="M 114 188 A 20 20 0 0 1 135 186" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <text x="64" y="210" fill="#fbbf24" font-family="monospace" font-size="12" font-weight="700">42°</text>
+
+  <!-- Joint nodes -->
+  <g fill="#22d3ee" stroke="#09111b" stroke-width="2">
+    <circle cx="142" cy="160" r="5"/>
+    <circle cx="210" cy="160" r="5"/>
+    <circle cx="122" cy="205" r="5" fill="#fbbf24"/>
+    <circle cx="146" cy="168" r="5" fill="#22c55e"/>
+    <circle cx="235" cy="208" r="5"/>
+    <circle cx="176" cy="215" r="5"/>
+    <circle cx="152" cy="262" r="5"/>
+    <circle cx="200" cy="262" r="5"/>
+  </g>
+
+  <!-- Right side workout telemetry -->
+  <rect x="370" y="78" width="246" height="232" rx="12" fill="#111e2e" stroke="#243b55"/>
+  <text x="388" y="104" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Supported Exercises</text>
+
+  <rect x="388" y="120" width="210" height="44" rx="8" fill="#16283d"/>
+  <text x="404" y="140" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Bicep Curls</text>
+  <text x="404" y="155" fill="#94a3b8" font-family="monospace" font-size="10.5">Elbow flexion rep counting</text>
+
+  <rect x="388" y="172" width="210" height="44" rx="8" fill="#16283d"/>
+  <text x="404" y="192" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Squats</text>
+  <text x="404" y="207" fill="#94a3b8" font-family="monospace" font-size="10.5">Hip &amp; knee depth tracking</text>
+
+  <rect x="388" y="224" width="210" height="44" rx="8" fill="#16283d"/>
+  <text x="404" y="244" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Push-Ups</text>
+  <text x="404" y="259" fill="#94a3b8" font-family="monospace" font-size="10.5">Shoulder-elbow angle check</text>
+
+  <text x="388" y="294" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">SQLite Workout History &amp; Charts</text>
+
+  <rect x="24" y="324" width="592" height="50" rx="10" fill="#111e2e" stroke="#243b55"/>
+  <text x="42" y="354" fill="#cbd5e1" font-family="monospace" font-size="11.5">Python • MediaPipe • OpenCV • FastAPI • SQLite • JavaScript</text>
+</svg>

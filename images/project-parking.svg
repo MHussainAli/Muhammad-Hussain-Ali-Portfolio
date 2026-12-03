@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="parking-title">
+  <title id="parking-title">Smart Parking AI Polygon Occupancy Detection Preview</title>
+  <defs>
+    <linearGradient id="bg-parking" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#0f2933"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="16" fill="url(#bg-parking)"/>
+  <!-- Header -->
+  <rect x="24" y="22" width="592" height="40" rx="10" fill="#111d30" stroke="#1e3a52"/>
+  <text x="42" y="47" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Smart Parking AI • YOLO11 + Polygon Occupancy</text>
+  <rect x="470" y="30" width="130" height="24" rx="6" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="535" y="46" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="11" font-weight="600">CSV / JSON EXPORT</text>
+
+  <!-- Parking lot canvas -->
+  <rect x="24" y="78" width="400" height="230" rx="12" fill="#09111c" stroke="#1e3a52"/>
+  <!-- Parking slots row 1 -->
+  <polygon points="48,104 128,104 120,178 40,178" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="2"/>
+  <rect x="56" y="118" width="56" height="46" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="84" y="145" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="10">P1 OCC</text>
+
+  <polygon points="142,104 222,104 214,178 134,178" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-width="2"/>
+  <text x="178" y="145" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="10">P2 FREE</text>
+
+  <polygon points="236,104 316,104 308,178 228,178" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="2"/>
+  <rect x="244" y="118" width="56" height="46" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="272" y="145" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="10">P3 OCC</text>
+
+  <polygon points="330,104 410,104 402,178 322,178" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-width="2"/>
+  <text x="366" y="145" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="10">P4 FREE</text>
+
+  <!-- Lane divider -->
+  <line x1="40" y1="200" x2="408" y2="200" stroke="#334155" stroke-width="2" stroke-dasharray="10 8"/>
+
+  <!-- Parking slots row 2 -->
+  <polygon points="48,220 128,220 120,290 40,290" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-width="2"/>
+  <text x="84" y="259" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="10">P5 FREE</text>
+
+  <polygon points="142,220 222,220 214,290 134,290" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="2"/>
+  <rect x="150" y="232" width="56" height="44" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="178" y="258" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="10">P6 OCC</text>
+
+  <polygon points="236,220 316,220 308,290 228,290" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-width="2"/>
+  <text x="272" y="259" text-anchor="middle" fill="#86efac" font-family="monospace" font-size="10">P7 FREE</text>
+
+  <polygon points="330,220 410,220 402,290 322,290" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="2"/>
+  <rect x="338" y="232" width="56" height="44" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="366" y="258" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="10">P8 OCC</text>
+
+  <!-- Right analytics panel -->
+  <rect x="440" y="78" width="176" height="230" rx="12" fill="#111d30" stroke="#1e3a52"/>
+  <text x="456" y="104" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Occupancy State</text>
+  <rect x="456" y="120" width="144" height="44" rx="8" fill="#064e3b" fill-opacity="0.55" stroke="#22c55e" stroke-opacity="0.5"/>
+  <text x="468" y="138" fill="#86efac" font-family="monospace" font-size="10">AVAILABLE</text>
+  <text x="468" y="156" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">4 Spaces</text>
+
+  <rect x="456" y="174" width="144" height="44" rx="8" fill="#450a0a" fill-opacity="0.55" stroke="#ef4444" stroke-opacity="0.5"/>
+  <text x="468" y="192" fill="#fca5a5" font-family="monospace" font-size="10">OCCUPIED</text>
+  <text x="468" y="210" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">4 Spaces</text>
+
+  <text x="456" y="244" fill="#38bdf8" font-family="monospace" font-size="10.5">TEMPORAL VOTING</text>
+  <text x="456" y="264" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Smooths frame-level</text>
+  <text x="456" y="280" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">vehicle detections</text>
+
+  <!-- Bottom -->
+  <rect x="24" y="324" width="592" height="50" rx="10" fill="#111d30" stroke="#1e3a52"/>
+  <text x="42" y="354" fill="#cbd5e1" font-family="monospace" font-size="11.5">Python • YOLO11 • OpenCV • FastAPI • SQLite • NumPy • FFmpeg</text>
+</svg>

@@ -2,224 +2,186 @@
 <html lang="en">
 
 <head>
-
-    <!-- ==========================================
-            BASIC SETTINGS
-    =========================================== -->
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Experience | Muhammad Hussain Ali</title>
-
-    <!-- Google Font -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (e) {}
+  </script>
+  <title>Experience | Muhammad Hussain Ali</title>
+  <meta name="description"
+    content="Internships and practical software development experience of Muhammad Hussain Ali across full-stack development, mobile QA testing, and Android app development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ==========================================
-                    HEADER
-    =========================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-mark" aria-hidden="true">MHA</span>
+        <span>Hussain Ali</span>
+      </a>
 
-    <header>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            <span>Menu</span>
+          </button>
 
-        <a href="index.html" class="logo">
-
-            Portfolio.
-
-        </a>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="education.html">Education</a></li>
-
-                <li><a href="skills.html">Skills</a></li>
-
-                <li><a href="experience.html" class="active">Experience</a></li>
-
-                <li><a href="projects.html">Projects</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html" class="active" aria-current="page">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </nav>
 
-    </header>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-option-dark">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <span class="theme-label">Dark</span>
+          </span>
+          <span class="theme-option-light">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            <span class="theme-label">Light</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- ==========================================
-                EXPERIENCE SECTION
-    =========================================== -->
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <header class="page-header" data-reveal>
+          <span class="eyebrow">Internships &amp; Practical Training</span>
+          <h1>Experience</h1>
+          <p>
+            Hands-on experience across full-stack web development, mobile quality assurance, and Android application
+            development.
+          </p>
+        </header>
 
-    <section class="experience-page">
+        <div class="timeline">
+          <article class="card timeline-card" data-reveal>
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-title">Full Stack Development Intern</h2>
+                <p class="timeline-org">CodeAlpha</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="badge-status badge-active">
+                  <span class="eyebrow-dot" aria-hidden="true"></span>
+                  In Progress
+                </span>
+                <span class="timeline-date">10 Nov 2026 – 10 Dec 2026</span>
+              </div>
+            </div>
 
-        <h1>Experience</h1>
+            <div class="timeline-body">
+              <p>
+                Currently participating in a learning-focused full-stack development internship (offer letter dated
+                6 November 2026).
+              </p>
+              <div class="tag-list">
+                <span class="tag">Full-Stack Development</span>
+                <span class="tag">Current Internship</span>
+              </div>
+            </div>
+          </article>
 
-        <p class="experience-intro">
+          <article class="card timeline-card" data-reveal>
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-title">Software Application Tester / QA Intern</h2>
+                <p class="timeline-org">Impulsive Soft, Lahore</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="badge-status badge-completed">Completed</span>
+                <span class="timeline-date">25 Jun 2025 – 25 Sep 2025</span>
+              </div>
+            </div>
 
-            My practical experience includes Frontend Development,
-            Manual Quality Assurance, Android Application Development,
-            and Artificial Intelligence based projects.
+            <div class="timeline-body">
+              <ul class="bullet-list">
+                <li>Performed manual testing of mobile applications across functional user flows.</li>
+                <li>Identified, documented, and reported software issues clearly for resolution.</li>
+                <li>Used Jira for structured bug tracking and issue management.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">Manual Testing</span>
+                <span class="tag">Mobile QA</span>
+                <span class="tag">Jira</span>
+                <span class="tag">Bug Reporting</span>
+              </div>
+            </div>
+          </article>
 
-        </p>
+          <article class="card timeline-card" data-reveal>
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-title">Android App Development</h2>
+                <p class="timeline-org">Tech-Hub Faisalabad (Tech-Hub Innovation Center)</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="badge-status badge-completed">Completed</span>
+                <span class="timeline-date">5 Mar 2025 – 4 Jun 2025</span>
+              </div>
+            </div>
 
-        <!-- =======================================
-                EXPERIENCE CARD 1
-        ======================================== -->
-
-        <div class="experience-card">
-
-            <h2>
-
-                QA Intern
-
-            </h2>
-
-            <h3>
-
-                Impulsive Soft
-
-            </h3>
-
-            <span>
-
-                Summer Internship 2025
-
-            </span>
-
-            <ul>
-
-                <li>Performed Manual Testing of Mobile Applications.</li>
-
-                <li>Created and executed test cases.</li>
-
-                <li>Reported bugs using Jira.</li>
-
-                <li>Worked with developers to verify bug fixes.</li>
-
-            </ul>
-
+            <div class="timeline-body">
+              <ul class="bullet-list">
+                <li>Completed three months of dedicated, practical Android application development work.</li>
+                <li>Applied core programming concepts to build functional mobile application interfaces and logic.</li>
+                <li>Recognized in the experience letter for team collaboration and meeting project deadlines.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">Android Studio</span>
+                <span class="tag">Java</span>
+                <span class="tag">Mobile UI</span>
+                <span class="tag">Team Collaboration</span>
+              </div>
+            </div>
+          </article>
         </div>
-
-        <!-- =======================================
-                EXPERIENCE CARD 2
-        ======================================== -->
-
-        <div class="experience-card">
-
-            <h2>
-
-                Frontend Developer
-
-            </h2>
-
-            <h3>
-
-                Academic & Personal Learning
-
-            </h3>
-
-            <span>
-
-                2023 - Present
-
-            </span>
-
-            <ul>
-
-                <li>Built responsive websites using HTML, CSS and JavaScript.</li>
-
-                <li>Developed React-based frontend interfaces.</li>
-
-                <li>Used Git and GitHub for version control.</li>
-
-                <li>Focused on clean and responsive UI design.</li>
-
-            </ul>
-
-        </div>
-
-        <!-- =======================================
-                EXPERIENCE CARD 3
-        ======================================== -->
-
-        <div class="experience-card">
-
-            <h2>
-
-                Mobile Application Development
-
-            </h2>
-
-            <h3>
-
-                Academic Project
-
-            </h3>
-
-            <span>
-
-                A+ Grade
-
-            </span>
-
-            <ul>
-
-                <li>Developed Android applications using Java.</li>
-
-                <li>Worked with Android Studio.</li>
-
-                <li>Implemented user-friendly interfaces.</li>
-
-            </ul>
-
-        </div>
-
+      </div>
     </section>
+  </main>
 
-    <!-- ==========================================
-                    FOOTER
-    =========================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Muhammad Hussain Ali</strong>
+        <p>© <span data-year>2026</span> Muhammad Hussain Ali. Built with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/MHussainAli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/m-hussain-ali-shah-a0116837b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:hussainbinfarooque@gmail.com">hussainbinfarooque@gmail.com</a></li>
+        <li><a href="https://github.com/MHussainAli/Muhammad-Hussain-Ali-Portfolio" target="_blank" rel="noopener noreferrer">Source Repo</a></li>
+      </ul>
+    </div>
+  </footer>
 
-    <footer>
-
-        <p>
-
-            © 2026 Muhammad Hussain Ali
-
-            <br>
-
-            All Rights Reserved.
-
-        </p>
-
-    </footer>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 
 </html>
